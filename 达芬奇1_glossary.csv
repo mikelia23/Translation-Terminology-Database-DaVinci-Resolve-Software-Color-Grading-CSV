@@ -1,0 +1,165 @@
+source,target,tgt_lng
+aces,aces,zh-CN
+acescg,acescg,zh-CN
+aces2065-1,aces2065-1,zh-CN
+aces proxy,aces 代理,zh-CN
+aces transform,aces 变换,zh-CN
+aces color space,aces 色彩空间,zh-CN
+aces workflow,aces 工作流程,zh-CN
+ocio,ocio,zh-CN
+ocio config,ocio 配置,zh-CN
+ocio view,ocio 视图,zh-CN
+ocio transform,ocio 变换,zh-CN
+lut,查找表,zh-CN
+cube lut,cube 查找表,zh-CN
+1d lut,一维查找表,zh-CN
+3d lut,三维查找表,zh-CN
+look lut,外观查找表,zh-CN
+technical lut,技术查找表,zh-CN
+display lut,显示查找表,zh-CN
+input lut,输入查找表,zh-CN
+log,对数,zh-CN
+linear,线性,zh-CN
+gamma,伽马,zh-CN
+tone mapping,色调映射,zh-CN
+tone map operator,色调映射算子,zh-CN
+display referred,显示参考,zh-CN
+scene referred,场景参考,zh-CN
+log3g10,log3g10,zh-CN
+logc,logc,zh-CN
+logc4,logc4,zh-CN
+slog,slog,zh-CN
+slog3,slog3,zh-CN
+vlog,vlog,zh-CN
+dlog,dlog,zh-CN
+film log,胶片对数,zh-CN
+rec709,rec709,zh-CN
+rec2020,rec2020,zh-CN
+dcip3,dcip3,zh-CN
+srgb,srgb,zh-CN
+hdr,hdr,zh-CN
+hdr10,hdr10,zh-CN
+hlg,hlg,zh-CN
+pq,pq,zh-CN
+gamma 2.2,伽马 2.2,zh-CN
+gamma 2.4,伽马 2.4,zh-CN
+bt1886,bt1886,zh-CN
+color space,色彩空间,zh-CN
+color management,色彩管理,zh-CN
+input transform,输入变换,zh-CN
+output transform,输出变换,zh-CN
+view transform,视图变换,zh-CN
+render transform,渲染变换,zh-CN
+reference rendering transform,参考渲染变换,zh-CN
+lmt,外观修改转换,zh-CN
+idt,输入设备转换,zh-CN
+odt,输出设备转换,zh-CN
+rtt,渲染转换,zh-CN
+grading,调色,zh-CN
+color grading,调色,zh-CN
+colorist,调色师,zh-CN
+primary correction,主色彩校正,zh-CN
+secondary correction,次级色彩校正,zh-CN
+exposure,曝光,zh-CN
+exposure value,曝光值,zh-CN
+contrast,对比度,zh-CN
+highlight,高光,zh-CN
+shadow,阴影,zh-CN
+midtones,中间调,zh-CN
+white balance,白平衡,zh-CN
+temperature,色温,zh-CN
+tint,色偏,zh-CN
+saturation,饱和度,zh-CN
+hue,色相,zh-CN
+vibrance,自然饱和度,zh-CN
+gain,增益,zh-CN
+lift,升起,zh-CN
+gamma curve,伽马曲线,zh-CN
+log curve,对数曲线,zh-CN
+input gamma,输入伽马,zh-CN
+output gamma,输出伽马,zh-CN
+tone curve,色调曲线,zh-CN
+rgb mixer,rgb 混合器,zh-CN
+channel mixer,通道混合器,zh-CN
+color wheel,色轮,zh-CN
+offset,偏移,zh-CN
+pivot,枢轴,zh-CN
+white point,白点,zh-CN
+black point,黑点,zh-CN
+exposure compensation,曝光补偿,zh-CN
+highlight compression,高光压缩,zh-CN
+shadow recovery,阴影恢复,zh-CN
+dynamic range,动态范围,zh-CN
+bit depth,位深,zh-CN
+10bit,10 位,zh-CN
+12bit,12 位,zh-CN
+16bit,16 位,zh-CN
+float,浮点,zh-CN
+half float,半精度浮点,zh-CN
+linear workflow,线性工作流程,zh-CN
+display device,显示设备,zh-CN
+monitor calibration,显示器校准,zh-CN
+color gamut,色域,zh-CN
+wide gamut,宽色域,zh-CN
+limited gamut,有限色域,zh-CN
+input gamut,输入色域,zh-CN
+output gamut,输出色域,zh-CN
+render gamut,渲染色域,zh-CN
+cct,相关色温,zh-CN
+cie xy,cie xy,zh-CN
+xyz color space,xyz 色彩空间,zh-CN
+scene linear,场景线性,zh-CN
+ocio color management,ocio 色彩管理,zh-CN
+log encoding,对数编码,zh-CN
+linear encoding,线性编码,zh-CN
+tonemap,色调映射,zh-CN
+filmic look,胶片外观,zh-CN
+cinematic look,电影质感,zh-CN
+film grain,胶片颗粒,zh-CN
+halation,晕光,zh-CN
+bloom,泛光,zh-CN
+glow,辉光,zh-CN
+color cast,色偏,zh-CN
+noise reduction,降噪,zh-CN
+denoise,降噪,zh-CN
+sharpen,锐化,zh-CN
+soft clip,软裁剪,zh-CN
+hard clip,硬裁剪,zh-CN
+reference white,参考白,zh-CN
+reference black,参考黑,zh-CN
+scene referred workflow,场景参考工作流,zh-CN
+display referred workflow,显示参考工作流,zh-CN
+tone reproduction,色调再现,zh-CN
+highlight rolloff,高光滚降,zh-CN
+shadow rolloff,阴影滚降,zh-CN
+exposure adjustment,曝光调整,zh-CN
+contrast adjustment,对比度调整,zh-CN
+color correction,色彩校正,zh-CN
+grading panel,调色面板,zh-CN
+log wheels,对数色轮,zh-CN
+printer lights,打印灯,zh-CN
+cdl,asc cdl,zh-CN
+lift gamma gain,升降伽马增益,zh-CN
+yRGB,yRGB,zh-CN
+ACES ODT,ACES 输出设备转换,zh-CN
+ACES IDT,ACES 输入设备转换,zh-CN
+ACES LMT,ACES 外观修改转换,zh-CN
+ACES RRT,ACES 参考渲染变换,zh-CN
+HDR grading,HDR 调色,zh-CN
+SDR grading,SDR 调色,zh-CN
+PQ curve,PQ 曲线,zh-CN
+HLG curve,HLG 曲线,zh-CN
+Rec709 gamma,Rec709 伽马,zh-CN
+ACEScg linear,ACEScg 线性,zh-CN
+ACES 1.3,ACES 1.3,zh-CN
+ACES 1.2,ACES 1.2,zh-CN
+ACES 2065-1,ACES 2065-1,zh-CN
+ACES AP0,ACES AP0,zh-CN
+ACES AP1,ACES AP1,zh-CN
+AP0 primaries,AP0 原色,zh-CN
+AP1 primaries,AP1 原色,zh-CN
+ACES reference gamut,ACES 参考色域,zh-CN
+ACES white point,ACES 白点,zh-CN
+ACES color science,ACES 色彩科学,zh-CN
+ACES documentation,ACES 文档,zh-CN
+ACES OCIO config,ACES OCIO 配置,zh-CN
